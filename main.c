@@ -531,7 +531,7 @@ void printReport() {
     //1-3. 전체 주문건수를 출력
     printf("Total Order: %d.\n", count);
     //1-4. status_names을 반복, 상태별 건수 출력
-    for(int i =0;i<count ;i++){
+    for(int i =0;i<STATUS_COUNT ;i++){
         printf("%-10s : %d\n", status_names[i], status_count[i]);
     }
     //1-5. 확적 매출과 미완료 예상 매출을 출력
